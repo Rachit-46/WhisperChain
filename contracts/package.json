@@ -1,0 +1,19 @@
+{
+  "name": "social-platform-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for Web3 Social Platform",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "deploy": "node deploy-and-update.js",
+    "update-addresses": "node scripts/update-addresses.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.0.0"
+  }
+}

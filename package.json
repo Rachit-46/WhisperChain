@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "ws": "node websocket-server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "posts": {
+    "0x583471697127b88d6b56108d80b8": {
+      "content": "Hello Guys",
+      "label": "Safe",
+      "timestamp": 1767586585062
+    },
+    "0xc3fa56208ab938170caf684d0ce": {
+      "content": "Hello from TestUser5",
+      "label": "Safe",
+      "timestamp": 1767632635141
+    },
+    "0xe1d7025ebccb086a74264bce0ed": {
+      "content": "Hello guys\n",
+      "label": "Safe",
+      "timestamp": 1767633878813
+    }
+  },
+  "friends": {
+    "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": [
+      "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    ],
+    "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": [
+      "0x70997970c51812dc3a010c7d01b50e0d17dc79c8"
+    ],
+    "0x976ea74026e726554db657fa54763abd0c3a0aa9": [
+      "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc",
+      "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65"
+    ],
+    "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc": [
+      "0x976ea74026e726554db657fa54763abd0c3a0aa9",
+      "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65"
+    ],
+    "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65": [
+      "0x976ea74026e726554db657fa54763abd0c3a0aa9",
+      "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc"
+    ]
+  },
+  "requests": {
+    "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": [],
+    "0x976ea74026e726554db657fa54763abd0c3a0aa9": [],
+    "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65": []
+  },
+  "messages": [],
+  "publicKeys": {
+    "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [],
+      "kty": "EC",
+      "x": "AwL0wCce2ZYnFKP9sqFsix_2WFq-1VkmwyOdEPVQbN0",
+      "y": "JNHNM9IXd7QIof9GMxRMjtNCuAuzfL8CWAgdUXvN20k"
+    },
+    "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [],
+      "kty": "EC",
+      "x": "8KT7pbdMIDbg4Rzt190pPOSJklyUvEjAtHnAPXuTIO0",
+      "y": "Z_5C01hifvBSYhw4qDVG_-hLH6K5pQqb8UsRE8M4DcE"
+    },
+    "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [],
+      "kty": "EC",
+      "x": "B7bl28K5dy3kQHZu3TtPVUmmW1lmWubAlI0k0kInHk4",
+      "y": "zkvnXP2o058R1cKh_qqs7c1b4flbLITABj3sFj6jrnk"
+    },
+    "0x976ea74026e726554db657fa54763abd0c3a0aa9": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [],
+      "kty": "EC",
+      "x": "usipvO_1XL2SHx9a6VeytD6RV-Fy87wm7O1p_PbbdwU",
+      "y": "vzf54rpaTwn0bPpziJcTXiwZs57B1QTlwrZRhP7XjfU"
+    },
+    "0xa0ee7a142d267c1f36714e4a8f75612f20a79720": {
+      "crv": "P-256",
+      "ext": true,
+      "key_ops": [],
+      "kty": "EC",
+      "x": "-iz8o7w-91v8gMuEOfhF9R7BHI3lPJZKqRi2WX2qwLg",
+      "y": "GlVwi6OZUcvhoKtSNG9LoEk60YMdgApQXdvSPU-wR_0"
+    }
+  }
+}
